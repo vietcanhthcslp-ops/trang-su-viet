@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang Sử Việt - Thư viện số khám phá sách và anh hùng lịch sử Việt Nam dành cho học sinh.">
+  <title>Trang Sử Việt | Thư viện số</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Trang Sử Việt - Trang chủ">
+      <span class="brand-mark">史</span>
+      <span><strong>TRANG SỬ VIỆT</strong><small>Đọc sách · Hiểu sử · Tự hào Việt Nam</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Trang chủ</a><a href="#books">Tủ sách</a><a href="#heroes">Anh hùng</a>
+      <a href="#timeline">Dòng thời gian</a><a href="#quiz">Thử tài</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">THƯ VIỆN SỐ DÀNH CHO HỌC SINH</span>
+        <h1>Mỗi trang sách<br><em>mở một trang sử</em></h1>
+        <p>Cùng khám phá những cuốn sách hay, những con người làm nên lịch sử và những dấu mốc đáng nhớ của dân tộc Việt Nam.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#heroes">Khám phá lịch sử</a><a class="btn btn-outline" href="#books">Tìm sách hay</a></div>
+      </div>
+      <div class="hero-seal" aria-hidden="true"><span>VIỆT<br>NAM</span><b>✦</b></div>
+      <div class="hero-bottom">TỪ CỘI NGUỒN ĐẾN TƯƠNG LAI <span>•</span> TRI THỨC LÀ SỨC MẠNH</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div><span class="eyebrow">GIỚI THIỆU DỰ ÁN</span><h2>Học lịch sử theo cách<br><em>của thế hệ số</em></h2></div>
+      <p>Trang Sử Việt kết nối sách, nhân vật, sự kiện và hoạt động trải nghiệm trong một không gian học tập trực tuyến. Học sinh không chỉ đọc mà còn khám phá, trả lời câu hỏi và chia sẻ điều mình học được.</p>
+    </section>
+
+    <section class="section-wrap" id="books">
+      <div class="section-heading"><div><span class="eyebrow">ĐỌC ĐỂ KHÁM PHÁ</span><h2>Tủ sách em yêu</h2><p>Những gợi ý đọc sách để hiểu thêm về lịch sử và con người Việt Nam.</p></div><span class="section-number">01 / BOOKS</span></div>
+      <div class="toolbar"><input id="bookSearch" type="search" placeholder="Tìm tên sách, tác giả hoặc chủ đề..." aria-label="Tìm sách"><select id="bookCategory" aria-label="Lọc thể loại"><option value="all">Tất cả chủ đề</option><option value="history">Lịch sử</option><option value="biography">Danh nhân</option><option value="literature">Văn học</option></select></div>
+      <div class="card-grid" id="bookGrid"></div>
+    </section>
+
+    <section class="dark-section" id="heroes">
+      <div class="section-wrap">
+        <div class="section-heading light"><div><span class="eyebrow">NHỮNG CON NGƯỜI LÀM NÊN LỊCH SỬ</span><h2>Gương sáng non sông</h2><p>Gặp gỡ những nhân vật tiêu biểu trong lịch sử Việt Nam.</p></div><span class="section-number">02 / HEROES</span></div>
+        <div class="toolbar dark-toolbar"><input id="heroSearch" type="search" placeholder="Tìm nhân vật lịch sử..." aria-label="Tìm nhân vật"><select id="heroPeriod" aria-label="Lọc thời kỳ"><option value="all">Tất cả thời kỳ</option><option value="early">Buổi đầu dựng nước</option><option value="medieval">Thời phong kiến</option><option value="modern">Thời cận - hiện đại</option></select></div>
+        <div class="hero-grid" id="heroGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="timeline">
+      <div class="section-heading"><div><span class="eyebrow">NHÌN LẠI HÀNH TRÌNH DÂN TỘC</span><h2>Dòng thời gian lịch sử</h2><p>Một số dấu mốc tiêu biểu để bắt đầu hành trình tìm hiểu.</p></div><span class="section-number">03 / TIMELINE</span></div>
+      <div class="timeline" id="timelineList"></div>
+      <p class="note">Dòng thời gian giới thiệu khái quát; khi mở rộng dự án cần bổ sung tư liệu, trích dẫn và thẩm định nội dung lịch sử.</p>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="section-wrap quiz-layout">
+        <div><span class="eyebrow">HỌC MÀ CHƠI · CHƠI MÀ HỌC</span><h2>Thử tài hiểu biết<br><em>lịch sử của bạn</em></h2><p>Trả lời nhanh các câu hỏi để ôn lại kiến thức lịch sử Việt Nam.</p><div class="quiz-stats"><span>03 câu hỏi mẫu</span><span>•</span><span>Chấm điểm tức thì</span></div></div>
+        <div class="quiz-card" id="quizCard"><div class="quiz-top"><span>THỬ THÁCH LỊCH SỬ</span><span id="quizProgress">01 / 03</span></div><h3 id="questionText"></h3><div id="answerList" class="answer-list"></div><p id="quizFeedback" class="feedback" aria-live="polite"></p><button class="btn btn-gold full" id="nextQuestion" disabled>Câu tiếp theo</button></div>
+      </div>
+    </section>
+
+    <section class="section-wrap closing">
+      <span class="eyebrow">CÙNG GÓP MỘT TRANG SỬ ĐẸP</span><h2>Tri thức được sẻ chia<br><em>sẽ lan tỏa mãi mãi</em></h2>
+      <p>Hãy đọc một cuốn sách, tìm hiểu một nhân vật và kể lại điều thú vị mà bạn khám phá được.</p>
+      <a class="btn btn-dark" href="mailto:trangsuviet@example.com?subject=Gop%20noi%20dung%20Trang%20Su%20Viet">Đề xuất nội dung</a>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">TRANG SỬ VIỆT</div><p>Thư viện số khám phá sách và lịch sử Việt Nam dành cho học sinh THCS.</p><small>Phiên bản thử nghiệm 1.0 · Nội dung cần được đối chiếu nguồn trước khi sử dụng chính thức.</small></footer>
+
+  <dialog id="detailDialog"><button class="dialog-close" id="dialogClose" aria-label="Đóng">×</button><div id="dialogContent"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
